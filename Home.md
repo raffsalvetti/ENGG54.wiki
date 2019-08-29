@@ -1,3 +1,12 @@
-# Manual Rápido do Kit de Desenvolvimento C5502 eZdsp (TMS320C5502) da Texas Instruments
+# Manual Rápido do Kit de Desenvolvimento C5502 eZdsp (TMS320C5502) da Texas Instruments ([Link Oficial](http://www.ti.com/tool/TMDX5502EZDSP))
 Este manual foi escrito de forma colaborativa pelos alunos da disciplina ENGG54 - Laboratório Integrado III - A, do curso de Engenharia de Computação da UFBA 2019.2.
 
+***
+* Visão Geral
+* Elementos Principais
+* Diagrama de Blocos
+* Mapa de Memória
+* Endereçamento I2C
+* Instalação e Configuração do Compilador (Code Composer Studio - CCS) para Linux
+* Criação/Importação de um Projeto CCS
+* Depuração no Hardware
