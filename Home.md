@@ -5,7 +5,7 @@ Este manual foi escrito de forma colaborativa pelos alunos da disciplina ENGG54 
 * [Visão Geral](https://github.com/raffsalvetti/ENGG54/wiki/Vis%C3%A3o-Geral)
 * [Elementos Principais](https://github.com/raffsalvetti/ENGG54/wiki/Elementos-Principais)
 * [Diagrama de Blocos](https://github.com/raffsalvetti/ENGG54/wiki/Diagrama-de-Blocos)
-* Mapa de Memória
+* [Mapa de Memória](https://github.com/raffsalvetti/ENGG54/wiki/Mapa-de-Mem%C3%B3ria)
 * Endereçamento I2C
 * Instalação e Configuração do Compilador (Code Composer Studio - CCS) para Linux
 * Criação/Importação de um Projeto CCS
