@@ -1,0 +1,1 @@
+![Block Diagram](https://github.com/raffsalvetti/ENGG54/blob/master/manual/imagens/blockdiagram.jpg)
