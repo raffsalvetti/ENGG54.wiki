@@ -31,3 +31,14 @@ As marcas vermelhas indicam interação.
 ***
 ![Passo 8](https://github.com/raffsalvetti/ENGG54/blob/master/manual/imagens/ccs_inst8.jpg)  
 ### Seleção e instalação do compilador para o Kit.
+***
+Após a instalação você pode querer adicionar o CSS à sua lista de aplicativos (menu de aplicativos do sistema).  
+Para isso, crie um arquivo chamado ccs9.desktop em /home/$USER/.local/share/applications com o seguinte conteúdo:  
+`[Desktop Entry]  
+Type=Application  
+Version=0.9.4  
+Name=Code Composer Studio 9.1.0 (CCS)  
+Comment=Code Composer Studio 9.1.0  
+Icon=/opt/ti/ccs910/ccs/doc/ccs.png  
+Exec=/opt/ti/ccs910/ccs/eclipse/ccstudio  
+Terminal=false`  
