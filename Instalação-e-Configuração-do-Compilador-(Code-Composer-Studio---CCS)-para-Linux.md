@@ -34,7 +34,6 @@ As marcas vermelhas indicam interação.
 ***
 Após a instalação você pode querer adicionar o CSS à sua lista de aplicativos (menu de aplicativos do sistema).  
 Para isso, crie um arquivo chamado ccs9.desktop em /home/$USER/.local/share/applications com o seguinte conteúdo:  
-<code>
     [Desktop Entry]  
     Type=Application  
     Version=0.9.4  
@@ -43,4 +42,3 @@ Para isso, crie um arquivo chamado ccs9.desktop em /home/$USER/.local/share/appl
     Icon=/opt/ti/ccs910/ccs/doc/ccs.png  
     Exec=/opt/ti/ccs910/ccs/eclipse/ccstudio  
     Terminal=false
-</code>
