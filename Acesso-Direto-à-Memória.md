@@ -12,4 +12,10 @@ O DMA é usado principalmente para transferir data entre a memoria interna e per
 * Bists de configuração para alta prioridade e baixa prioridade para cada canal.
 * Sincronização de eventos. Cada canal pode enviar uma interrupção para a CPU.
 * Pode-se colocar o DMA em um estado de baixo consumo(idle).
+### Diagrama de Blocos DMA:
+![Diagrama DMA](https://github.com/raffsalvetti/ENGG54/blob/master/manual/imagens/DMA.PNG)
+#### Portas Utilizadas:
+* Quatro portas padrão: O controlador DMA possui uma porta padrão para cada recurso: dual access RAM(DARAM), single access (SARAM), memória externa, e periféricos.
+* Portas auxiliares: A quinta porta supor dados transferidos entre a memória e o EHPI. O EHPI não pode acessas as portas periféricas, deve-se armazenar dados em memoria como um buffer temporário. A transferência entre EHPI e as portas de acesso a  memória não utiliza os Canais DMA.
 
+### Canais e Portas de Acesso
