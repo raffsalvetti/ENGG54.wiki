@@ -1,15 +1,15 @@
 O kit eZdsp5502 conta com um display OLED de 96x16 pixels, que permite o usuário exibir imagens (Ex: informações de algum processo, mensagens de debug, etc...).
 Para comunicação entre o DSP e o controlador do display (SSD1306), é utilizado o barramento I2C, sendo o endereço 0x3C pertencente ao controlador do display.
 
-![](https://github.com/raffsalvetti/ENGG54/blob/master/manual/imagens/i2c_oled.png)
+![Display OLED](https://github.com/raffsalvetti/ENGG54/blob/master/manual/imagens/i2c_oled.png)
 
-**INICIANDO UM PROJETO COM DISPLAY**
+### **INICIANDO UM PROJETO COM DISPLAY**
 
 Para iniciarmos o uso do display, precisamos adicionar os seguintes headers:
-*ezdsp5502.h
-*ezdsp5502_i2c.h
-*ezdsp5502_gpio.h
-*csl_gpio.h
+* ezdsp5502.h
+* ezdsp5502_i2c.h
+* ezdsp5502_gpio.h
+* csl_gpio.h
 
 -> Os headers que começam com "ezdsp" são encontrados no site da Spectrum Digital, bem como alguns exemplos. O header "csl" é encontrado tanto no site da Spectrum Digital quanto no próprio site da Texas Instruments
 
@@ -17,3 +17,4 @@ Para iniciarmos o uso do display, precisamos adicionar os seguintes headers:
 
 Tendo feito isto, começaremos a codificação:
 
+![](https://github.com/raffsalvetti/ENGG54/blob/master/manual/imagens/header_oled.png)
