@@ -18,3 +18,6 @@ Para iniciarmos o uso do display, precisamos adicionar os seguintes headers:
 Tendo feito isto, começaremos a codificação:
 
 ![](https://github.com/raffsalvetti/ENGG54/blob/master/manual/imagens/header_oled.png)
+
+Agora, é necessário acionar o controlador do display, assim como configurá-lo.
+O padrão utilizado no exemplo da Spectrum é com o preenchimento por página. Apesar disto, utilizaremos mais o preenchimento horizontal (similar ao utilizado no padrão VGA (*Video Graphics Array).
