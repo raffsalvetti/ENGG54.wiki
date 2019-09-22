@@ -20,4 +20,9 @@ Tendo feito isto, começaremos a codificação:
 ![](https://github.com/raffsalvetti/ENGG54/blob/master/manual/imagens/header_oled.png)
 
 Agora, é necessário acionar o controlador do display, assim como configurá-lo.
-O padrão utilizado no exemplo da Spectrum é com o preenchimento por página. Apesar disto, utilizaremos mais o preenchimento horizontal (similar ao utilizado no padrão VGA (*Video Graphics Array).
+
+-> Primeiro, habilitaremos a porta 1 do GPIO I2C, pois, a alimentação do display é ligada neste pino (veja datasheet).
+
+
+
+O padrão utilizado no exemplo da Spectrum é com o preenchimento por página. Apesar disto, utilizaremos mais o preenchimento horizontal (similar ao utilizado no padrão **VGA** (Video Graphics Array).
