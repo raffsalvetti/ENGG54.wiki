@@ -77,9 +77,9 @@ Em seguida, desativaremos o modo *scroll* e trocaremos a forma de endereçamento
     cmd[2] = 0x00 & 0x00FF;   //setar modo horizontal
     osd9616_multiSend(cmd,3);
 ```
-![](https://github.com/raffsalvetti/ENGG54/blob/master/manual/imagens/horizontal.png)
 
-     ** Modo de endereçamento horizontal **
+#### **Modo de endereçamento horizontal** 
+![](https://github.com/raffsalvetti/ENGG54/blob/master/manual/imagens/horizontal.png)
 
 
 
