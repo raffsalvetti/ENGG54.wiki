@@ -179,6 +179,8 @@ No trecho abaixo, temos um código que manda 192 bytes de zeros (192 = 96 * 2 pa
 	     osd9616_send(0x40,comandos[x]);
 	 }
 ```
+
+![Resultado final ](https://github.com/raffsalvetti/ENGG54/blob/master/manual/imagens/Display.jpeg)
 Dentro deste repositório existe o código-fonte do programa "bitmap_reader_v2.cpp", onde o usuário pode extrair o mapa de bits de qualquer imagem no formato Bitmap (versão Windows), desde que a imagem tenha 96x16 pixels e utilize o padrão de cores RGB e sem compactação. Arquivos bitmap com padrão de cores Grayscale ainda não funcionam.
 ## Como utilizar o programinha para extrair imagens?
  1. Você precisa de uma imagem 96x16 RGB em Bitmap. 
