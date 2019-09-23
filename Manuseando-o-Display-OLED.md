@@ -67,19 +67,20 @@ Com a parte de alimentação acionada, configuramos os modos de endereçamento e
  
 A tabela dos comandos e seus respectivos códigos se encontra na página 30 do * datasheet * do SSD1306.
 
-Em seguida, desativaremos o modo *scroll* e a forma de endereçamento para **Modo Horizontal** (veja no datasheet do controlador):
+Em seguida, desativaremos o modo *scroll* e trocaremos a forma de endereçamento para **Modo Horizontal** (veja no datasheet do controlador):
 ```C
     Uint16 cmd[5];  //Array p/ armazenar bytes de comandos
     osd9616_send(0x00, 0x2E); //Desativa scroll
     
-    cmd[0] = 0x0000;![](https://github.com/raffsalvetti/ENGG54/blob/master/manual/imagens/header_display.png)
+    cmd[0] = 0x0000;
     cmd[1] = 0x20;  //Alterar modo de endereçamento da imagem
     cmd[2] = 0x00 & 0x00FF;   //setar modo horizontal
     osd9616_multiSend(cmd,3);
 ```
 ![](https://github.com/raffsalvetti/ENGG54/blob/master/manual/imagens/horizontal.png)
 
-     **Modo de endereçamento horizontal**
+     ** Modo de endereçamento horizontal **
+
 
 
 Informaremos em qual coluna deve começar e qual deve terminar, além das páginas inicial e final; configuração de linha inicial; ajuste de contraste, ativar modo piscante: 
