@@ -7,6 +7,3 @@ Após instalar e configurar o Code Composer Studio deve-se definir o local de tr
 ![Configuração do projeto](https://github.com/raffsalvetti/ENGG54/blob/master/manual/imagens/cssConfigdef.png)
  
  Note que você deverá configurar também o "Linker command file" (arquivos com a extensão .cmd), pois poderá ocorrer problemas de memória de programa na gravação do código na placa ao utilizar-se o código gerado automaticamente (isso foi detectado nas versões v8 e v9 do CCS).
-## Configuração do ambiente(Build):
-## Importando um Projeto CCS:
-Devido as diferentes versões do CCS é recomendável que se crie um novo projeto e adicione os arquivos de código fonte e bibliotecas.
