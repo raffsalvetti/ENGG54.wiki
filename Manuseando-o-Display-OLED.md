@@ -186,9 +186,9 @@ No trecho abaixo, temos um código que manda 192 bytes de zeros (192 = 96 * 2 pa
 Dentro deste repositório existe o código-fonte do programa "bitmap_reader_v2.cpp", onde o usuário pode extrair o mapa de bits de qualquer imagem no formato Bitmap (versão Windows), desde que a imagem tenha 96x16 pixels e utilize o padrão de cores RGB e sem compactação. Arquivos bitmap com padrão de cores Grayscale ainda não funcionam.
 ## Como utilizar o programinha para extrair imagens?
  1. Você precisa de uma imagem 96x16 RGB em Bitmap. 
- 2. renomeie essa imagem para "bittest.bmp". 
+ 2. renomeie essa imagem para "bittest.bmp" e coloque-a na mesma pasta do programa. 
  3. execute o programa e aguarde sua finalização. 
- 4. Caso não exiba mensagem de erro, feche o programa e procure o arquivo "saida.txt" no mesmo diretório do executável do programa. 
+ 4. Caso não exiba mensagem de erro, feche o programa e procure o arquivo "saida.txt" no mesmo diretório do executável do programa. Se for exibida mensagem de erro, apague (caso tenha) o arquivo "saida.txt", pois muito provavelmente este arquivo estará com uma estrutura errônea. Em seguida, reexecute o programa. 
  5. Extraia os trechos de código que estão dentro do arquivo "saida.txt" e coloque-os dentro de seu código-fonte do DSP. Observe que, caso já tenha feito esse processo anteriormente, só será necessário copiar os valores do array "comandos[192] =... " para seu código (este array contém as informações dos pixels de sua imagem
  6. Caso desejar, você pode alterar o valor da cor-limite no "#define COLOR_LIMIT " antes de compilar seu binário, assim como adicionar/remover/otimizar as funcionalidades deste programa.
 
