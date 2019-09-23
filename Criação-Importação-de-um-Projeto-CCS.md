@@ -5,5 +5,5 @@ Após instalar e configurar o Code Composer Studio deve-se definir o local de tr
 ![criação de um projeto css](https://github.com/raffsalvetti/ENGG54/blob/master/manual/imagens/ccsProjectdef.png)
 ## Configuração do Projeto:
 ![Configuração do projeto](https://github.com/raffsalvetti/ENGG54/blob/master/manual/imagens/cssConfigdef.png)
-
+## Configuração do ambiente(Build):
 ## Importando um Projeto CCS:
