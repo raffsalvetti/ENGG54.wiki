@@ -13,13 +13,16 @@ Para iniciarmos o uso do display, precisamos adicionar os seguintes headers:
 
 -> Os headers que começam com "ezdsp" são encontrados no site da Spectrum Digital, bem como alguns exemplos. O header "csl" é encontrado tanto no site da Spectrum Digital quanto no próprio site da Texas Instruments.
 
-->Funções disponíveis:
- -------> ezdsp5502.h ->
-                       EZDSP5502_init( ): Inicializa a placa (comunicação I2C, GPIO, etc...);
-                       EZDSP5502_wait( Uint32 usec ): executa um laço FOR com o intuito de gerar um atraso na execução. O valor-limite deste laço é dado por *usec*;
-                       EZDSP5502_waitusec( Uint32 usec ): Similar à função anterior, com uma multiplicação do atraso por 16;
- -------> ezdsp5502_i2c.h ->
-                       EZDSP5502_I2C_write() : Manda os bytes de dados p/ o controlador do display;
+## Funções disponíveis:
+ ### -------> ezdsp5502.h:
+                Int16 EZDSP5502_init( ): Inicializa a placa (comunicação I2C, GPIO, etc...);
+                void EZDSP5502_wait( Uint32 usec ): executa um laço FOR com o intuito de gerar um atraso na execução. O valor-limite deste laço é dado por *usec*;
+                void EZDSP5502_waitusec( Uint32 usec ): Similar à função anterior, com uma multiplicação do atraso por 16;
+### -------> ezdsp5502_i2c.h:
+                Int16 EZDSP5502_I2C_init(): Inicializa o barramento I2C;
+                Int16 EZDSP5502_I2C_close(): Desativa o barramento I2C;
+                Int16 EZDSP5502_I2C_read( Uint16 i2c_addr, Uint16* data, Uint16 len );
+                Int16 EZDSP5502_I2C_write( Uint16 i2c_addr, Uint16* data, Uint16 len) : Manda os *len* bytes de dados apontados por *data para o endereço i2c_addr o controlador do display;
 
 
 É importante lembrar que você deve referenciar estes headers, ou a pasta onde eles estão, nas configurações do seu projeto, bem como os arquivos de biblioteca (extensão .lib).
