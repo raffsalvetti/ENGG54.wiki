@@ -3,7 +3,7 @@
 * Transferir dados entre memória interna, memória externa, e periféricos embarcados.
 * Transferir dados entre EHPI e a memória
 
-O DMA é usado principalmente para transferir data entre a memoria interna e periféricos. Através dele é possível transferir dados independentemente da CPU, o processador do modulo DPS pode executar tarefas em primeiro plano enquanto o DMA transfere dados em segundo plano. Existem seis canais, cada um permitindo diferentes operações. Cada canal possui uma interrupção associado a um evento e podem ser programados de forma independente.
+O DMA é usado principalmente para transferir dados entre a memoria interna e periféricos. Através dele é possível transferir dados independentemente da CPU, o processador do modulo DPS pode executar tarefas em primeiro plano enquanto o DMA transfere dados em segundo plano. Existem seis canais, cada um permitindo diferentes operações. Cada canal possui uma interrupção associado a um evento e podem ser programados de forma independente.
 
 Os canais associados possuem seus próprios eventos de interrupções. A tabela mostrada a seguir ilustra os eventos de sincronização:
 ![](https://github.com/raffsalvetti/ENGG54/blob/master/manual/imagens/eventossync.PNG)
