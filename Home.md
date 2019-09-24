@@ -6,7 +6,7 @@ Este manual foi escrito de forma colaborativa pelos alunos da disciplina ENGG54 
 * [Elementos Principais](https://github.com/raffsalvetti/ENGG54/wiki/Elementos-Principais)
 * [Diagrama de Blocos](https://github.com/raffsalvetti/ENGG54/wiki/Diagrama-de-Blocos)
 * [Mapa de Memória](https://github.com/raffsalvetti/ENGG54/wiki/Mapa-de-Mem%C3%B3ria)
-* [Memória SDRAM] (https://github.com/raffsalvetti/ENGG54.wiki.git)
+* [Memória SDRAM](https://github.com/raffsalvetti/ENGG54.wiki.git)
 * [Endereçamento I2C](https://github.com/raffsalvetti/ENGG54/wiki/Endere%C3%A7amento-I2C)
 * [Instalação e Configuração do Compilador (Code Composer Studio - CCS) para Linux](https://github.com/raffsalvetti/ENGG54/wiki/Instala%C3%A7%C3%A3o-e-Configura%C3%A7%C3%A3o-do-Compilador-(Code-Composer-Studio---CCS)-para-Linux)
 * [Criação/Importação de um projeto CCS](https://github.com/raffsalvetti/ENGG54/wiki/Cria%C3%A7%C3%A3o-Importa%C3%A7%C3%A3o-de-um-Projeto-CCS)
