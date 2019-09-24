@@ -2,6 +2,7 @@ Synchronous dynamic random-access memory (memória de acesso aleatório dinâmic
 Ao analisar o código obtido pelo fabricante da placa TMS320C5502 eZdsp foi observado, que o código relacionado a memória SDRAM não estava demonstrando se a memória estava de fato funcionando, pois um trecho do código não respondia adequadamente após compilado.
 O trecho abaixo retirado do arquivo main.c mostra que após executado o programa, deveria ao final mostrar uma mensagem erro ou teste executado com sucesso, mas por uma razão ou outra esse trecho não está sendo executada e logo não obtemos confirmação alguma por parte do código.
 
+```C
 if ( TestFail != 0 )
     {
         /* Print error message */
@@ -13,6 +14,7 @@ if ( TestFail != 0 )
         printf( "    PASS\n" );
         printf( "\n***ALL Tests Passed***\n" );
     }
+```C
 
 Devido a essa situação, foram analisadas outras formas de como deveríamos solucionar este problema e após algumas tentativas chegamos a uma solução simples mas muito eficaz. Foram utilizados alguns trechos do código da função LED, com o intuito dos próprios LEDs da placa nos auxiliasse na confirmação de funcionamento do código, já que o código original de memória não estava funcionando. segue abaixo a modificação:
 
