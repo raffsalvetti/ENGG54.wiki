@@ -14,10 +14,11 @@ if ( TestFail != 0 )
         printf( "    PASS\n" );
         printf( "\n***ALL Tests Passed***\n" );
     }
-```C
+```
 
 Devido a essa situação, foram analisadas outras formas de como deveríamos solucionar este problema e após algumas tentativas chegamos a uma solução simples mas muito eficaz. Foram utilizados alguns trechos do código da função LED, com o intuito dos próprios LEDs da placa nos auxiliasse na confirmação de funcionamento do código, já que o código original de memória não estava funcionando. segue abaixo a modificação:
 
+```C
 #include "stdio.h"
 #include "ezdsp5502.h"
 #include "sdram_test.h"
@@ -72,6 +73,7 @@ void main( void )
 
     StopTest();
 }
+```
 
 Para que de fato funcionasse esse artifício, tivemos que colocar a biblioteca da função LED, declarar cada função que seria executada e ao final incluir na função if as instruções de ligar diferentes LEDs para determinadas confirmações ou de erro ou de execução com sucesso.
 Por fim, foram testadas essas novas instruções e foram obtidos os resultados com sucesso e além disso foi possível de fato comprovar que a memória está funcionando de maneira adequada.
