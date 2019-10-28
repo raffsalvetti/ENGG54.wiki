@@ -1,7 +1,7 @@
 # Manual Rápido do Kit de Desenvolvimento C5502 eZdsp (TMS320C5502) da Texas Instruments ([Link Oficial](http://www.ti.com/tool/TMDX5502EZDSP))
 Este manual foi escrito de forma colaborativa pelos alunos da disciplina ENGG54 - Laboratório Integrado III - A, do curso de Engenharia de Computação da UFBA 2019.2.
 
-#NOVO# Problema 2 - Efeitos de Guitarra no DSP!
+# NOVO! -> Problema 2 - Efeitos de Guitarra no DSP (Veja após o manual abaixo)
 
 ***
 * [Visão Geral](https://github.com/raffsalvetti/ENGG54/wiki/Vis%C3%A3o-Geral)
