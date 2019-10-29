@@ -16,5 +16,5 @@ Este manual foi escrito de forma colaborativa pelos alunos da disciplina ENGG54 
   * [Codec de Audio](https://github.com/raffsalvetti/ENGG54/wiki/Codec-de-%C3%81udio)
 
 
-# NOVO! -> Problema 2 - Efeitos de Guitarra no DSP (Veja após o manual abaixo)
+# Processador multiefeitos para áudio
 * [Introdução](https://github.com/raffsalvetti/ENGG54/wiki/Introdu%C3%A7%C3%A3o)
