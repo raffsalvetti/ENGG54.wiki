@@ -20,3 +20,4 @@ Este manual foi escrito de forma colaborativa pelos alunos da disciplina ENGG54 
 * [Introdução](https://github.com/raffsalvetti/ENGG54/wiki/Introdu%C3%A7%C3%A3o)
 * Exemplos:
   * [Exemplo 1: Filtro Vibrato](https://github.com/raffsalvetti/ENGG54/wiki/Exemplo-1:-Filtro-Vibrato)
+* [Scripts Auxiliares](https://github.com/raffsalvetti/ENGG54/wiki/Scripts-Auxiliares)
