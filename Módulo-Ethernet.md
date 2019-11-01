@@ -29,7 +29,7 @@ Vale lembrar que:
  - O nível de tensão HIGH significa DESLIGAR o LED
  - O nível de tensão LOW significa LIGAR o LED
  - LED0 = AZUL
- - LED1 = LARANJA
+ - LED1 = AMARELO
  - LED2 = VERMELHO
  - LED3 = VERDE
  - As chamadas da função printf foram comentadas no código
