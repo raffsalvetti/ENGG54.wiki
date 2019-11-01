@@ -95,14 +95,16 @@ Depois de enviar o pacote, o programa entra num loop, *while((enet_regread(0x92)
 Nessa imagem é mostrado os dois frames passando pelo log do tcpdump, um programa muito usado para depurar e verificar os pacotes que passam por uma interface de rede.  
 O primeiro grupo, com os marcadores, é o frame de teste enviado pelo kit de desenvolvimento. O segundo grupo é um *echo* do frame enviado pelo programa de teste auxiliar que pode ser encontrado [aqui](https://github.com/raffsalvetti/ENGG54/tree/master/rawEthernet).
 
-Nas próximas imagens é mostrado o estado da placa para cada uma das situações respectivamente: 
- - Aguardando Link (LED amarelo aceso)
- - Sucesso (LED verde aceso)
- - Erro (LED vermelho aceso)
+Nas próximas imagens é mostrado o estado da placa: 
 
 ![Aguardando Link](https://github.com/raffsalvetti/ENGG54/blob/master/enet/imagens/testes/aguardando_link.jpg)  
+ - Aguardando Link ou cabo Ethernet desconectado (LED amarelo aceso)
+
 ![Sucesso](https://github.com/raffsalvetti/ENGG54/blob/master/enet/imagens/testes/sucesso.jpg)  
+ - Sucesso (LED verde aceso)
+
 ![Erro](https://github.com/raffsalvetti/ENGG54/blob/master/enet/imagens/testes/erro.jpg)  
+ - Erro (LED vermelho aceso)
 
 
 # Dica
