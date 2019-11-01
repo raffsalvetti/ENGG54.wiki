@@ -14,6 +14,7 @@ Este manual foi escrito de forma colaborativa pelos alunos da disciplina ENGG54 
   * [Display OLED](https://github.com/raffsalvetti/ENGG54/wiki/Manuseando-o-Display-OLED)
   * [Acesso Direto à Memória](https://github.com/raffsalvetti/ENGG54/wiki/Acesso-Direto-%C3%A0-Mem%C3%B3ria)
   * [Codec de Audio](https://github.com/raffsalvetti/ENGG54/wiki/Codec-de-%C3%81udio)
+  * [Módulo Ethernet](https://github.com/raffsalvetti/ENGG54/wiki/M%C3%B3dulo-Ethernet)
 
 
 # Processador multiefeitos para áudio
