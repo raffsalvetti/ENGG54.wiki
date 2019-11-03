@@ -93,7 +93,7 @@ Depois de enviar o pacote, o programa entra num loop, *while((enet_regread(0x92)
 
 ![tcpdump](https://github.com/raffsalvetti/ENGG54/tree/master/manual/imagens/tcpdump_test.png)  
 Nessa imagem é mostrado os dois frames passando pelo log do tcpdump, um programa muito usado para depurar e verificar os pacotes que passam por uma interface de rede.  
-O primeiro grupo, com os marcadores, é o frame de teste enviado pelo kit de desenvolvimento. O segundo grupo é um *echo* do frame enviado pelo programa de teste auxiliar que pode ser encontrado [aqui](https://github.com/raffsalvetti/ENGG54/tree/master/rawEthernet).
+O primeiro grupo, com os marcadores, é o frame de teste enviado pelo kit de desenvolvimento. O segundo grupo é um *echo* do frame enviado pelo programa de teste auxiliar que pode ser encontrado [aqui](https://github.com/raffsalvetti/ENGG54/tree/master/manual/Exemplos/Ethernet/rawEthernet).
 
 Nas próximas imagens é mostrado o estado da placa: 
 
@@ -111,7 +111,7 @@ Nas próximas imagens é mostrado o estado da placa:
 
 Quando o programa era carregado na placa pelo programador embutido no CCS, de forma intermitente, aparecia uma mensagem de erro no console como mostrado na imagem.  
 
-![Erro_Console_CCS](https://github.com/raffsalvetti/ENGG54/tree/master/manual/imagens/debug_error.png)  
+![Erro_Console_CCS](https://github.com/raffsalvetti/ENGG54/blob/master/manual/imagens/debug_error.png)  
 
 Se isso acontecer, execute o seguinte procedimento:
  - Clique com o botão direito no projeto e abra a janela de propriedade
