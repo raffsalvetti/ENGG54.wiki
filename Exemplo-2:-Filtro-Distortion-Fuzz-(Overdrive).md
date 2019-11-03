@@ -1,4 +1,4 @@
-# Filtro Fuzz ou Distorção
+# Filtro Fuzz ou Distorção (Overdrive)
 ***
 
 A forma mais prática para criar um filtro de distorção é cortar ou clipar a amplitude do sinal de saída. No domínio analógico isso pode ser feito usando restritores e diodos. No domínio digital, isso é realizado através de um overflow aplicado da saída do filtro.  
