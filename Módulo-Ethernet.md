@@ -82,7 +82,7 @@ Para o programa de teste, a configuração foi a seguinte:
 
 Na função **main** é chamada a função **enet_test**, que configura o módulo ethernet com os parâmetros mencionados acima. Logo apos, envia para a rede um array de bytes chamado *testpacket*, visualizado na imagem seguinte, contendo um frame ethernet com os endereços MAC de origem e destino (boradcast ff:ff:ff:ff:ff), através da função **enet_txpacket**, que recebe o array e seu tamanho como parâmetros.
 
-![testpacket](https://github.com/raffsalvetti/ENGG54/blob/master/enet/imagens/byte_array.png)  
+![testpacket](https://github.com/raffsalvetti/ENGG54/tree/master/manual/imagens/byte_array.png)  
 Array contendo informações do frame ethernet.  
 - Na cor verde, está a configuração do MAC destino, no caso boradcast.  
 - Em laranja, está o MAC do kit de desenvolvimento.  
@@ -91,19 +91,19 @@ Array contendo informações do frame ethernet.
 
 Depois de enviar o pacote, o programa entra num loop, *while((enet_regread(0x92) & 0x2000) == 0)*, e aguarda receber o mesmo pacote que enviou por broadcast. Se o pacote tem o mesmo tamanho, o LED verde ascende, caso contrario o led vermelho ascende e o teste é encerrado.
 
-![tcpdump](https://github.com/raffsalvetti/ENGG54/blob/master/enet/imagens/tcpdump_test.png)  
+![tcpdump](https://github.com/raffsalvetti/ENGG54/tree/master/manual/imagens/tcpdump_test.png)  
 Nessa imagem é mostrado os dois frames passando pelo log do tcpdump, um programa muito usado para depurar e verificar os pacotes que passam por uma interface de rede.  
 O primeiro grupo, com os marcadores, é o frame de teste enviado pelo kit de desenvolvimento. O segundo grupo é um *echo* do frame enviado pelo programa de teste auxiliar que pode ser encontrado [aqui](https://github.com/raffsalvetti/ENGG54/tree/master/rawEthernet).
 
 Nas próximas imagens é mostrado o estado da placa: 
 
-![Aguardando Link](https://github.com/raffsalvetti/ENGG54/blob/master/enet/imagens/testes/aguardando_link.jpg)  
+![Aguardando Link](https://github.com/raffsalvetti/ENGG54/tree/master/manual/imagens/testes/aguardando_link.jpg)  
  - Aguardando Link ou cabo Ethernet desconectado (LED amarelo aceso)
 
-![Sucesso](https://github.com/raffsalvetti/ENGG54/blob/master/enet/imagens/testes/sucesso.jpg)  
+![Sucesso](https://github.com/raffsalvetti/ENGG54/tree/master/manual/imagens/testes/sucesso.jpg)  
  - Sucesso (LED verde aceso)
 
-![Erro](https://github.com/raffsalvetti/ENGG54/blob/master/enet/imagens/testes/erro.jpg)  
+![Erro](https://github.com/raffsalvetti/ENGG54/tree/master/manual/imagens/testes/erro.jpg)  
  - Erro (LED vermelho aceso)
 
 
@@ -111,7 +111,7 @@ Nas próximas imagens é mostrado o estado da placa:
 
 Quando o programa era carregado na placa pelo programador embutido no CCS, de forma intermitente, aparecia uma mensagem de erro no console como mostrado na imagem.  
 
-![Erro_Console_CCS](https://github.com/raffsalvetti/ENGG54/blob/master/enet/imagens/debug_error.png)  
+![Erro_Console_CCS](https://github.com/raffsalvetti/ENGG54/tree/master/manual/imagens/debug_error.png)  
 
 Se isso acontecer, execute o seguinte procedimento:
  - Clique com o botão direito no projeto e abra a janela de propriedade
@@ -119,8 +119,8 @@ Se isso acontecer, execute o seguinte procedimento:
  - Clique em "Verify..." e espere o CCS se comunicar com o kit
  - Clique em "Apply and Close"  
 
-![General_Config](https://github.com/raffsalvetti/ENGG54/blob/master/enet/imagens/debug_configuration.png)  
+![General_Config](https://github.com/raffsalvetti/ENGG54/tree/master/manual/imagens/debug_configuration.png)  
 Configurações
 
-![Verify...](https://github.com/raffsalvetti/ENGG54/blob/master/enet/imagens/connection_test.png)  
+![Verify...](https://github.com/raffsalvetti/ENGG54/tree/master/manual/imagens/connection_test.png)  
 Verificando conexão com a placa
